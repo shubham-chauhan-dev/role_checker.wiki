@@ -2,7 +2,7 @@
 
 A Ruby gem for dynamic role checking.
 
-** Installation**
+**Installation**
 
 gem install role_checker
 
