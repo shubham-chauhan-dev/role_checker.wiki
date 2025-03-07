@@ -1,4 +1,4 @@
-**RoleChecker**
+## RoleChecker
 
 A Ruby gem for dynamic role checking.
 
