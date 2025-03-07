@@ -2,11 +2,11 @@
 
 A Ruby gem for dynamic role checking.
 
-**# Installation**
+** Installation**
 
 gem install role_checker
 
-## Usage
+**Usage**
 
 ``class User``
   ``include RoleChecker``
