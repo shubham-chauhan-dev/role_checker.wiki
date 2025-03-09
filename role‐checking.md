@@ -7,15 +7,12 @@ A Ruby gem for dynamic role checking.
 gem install role_checker
 
 ## Usage
-`class User`
-  `include RoleChecker`
+  `include RoleChecker #Added in to user.rb file`
   
   `define_roles(%w[admin user editor]) #It need to add bottom of the class and change the role according to your project.`
- `end`
 
-`user = User.new("admin")`
-`puts user.admin?  # true`
-`puts user.user?   # false`
+
+`puts User.first.admin?  # true`
 
 <!-- ## Development
 
