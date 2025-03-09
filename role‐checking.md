@@ -9,7 +9,7 @@ gem install role_checker
 ## Usage
   `include RoleChecker #Added in to user.rb file`
   
-  `define_roles(%w[admin user editor]) #It need to add bottom of the class and change the role according to your project.`
+  `define_roles(%w[admin user editor]) #It need to add bottom of the class(user.rb) and change the role according to your project.`
 
 
 `puts User.first.admin?  # true`
